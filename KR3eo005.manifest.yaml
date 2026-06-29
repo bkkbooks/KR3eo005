@@ -1,0 +1,477 @@
+canonical_identifier: bkk:krp/KR3eo005/v1
+canonical_location: https://kanripo.org/bkk/KR3eo005/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 養生秘旨
+  identifiers:
+    krp: KR3eo005
+  tags:
+    kr-categories: KR3eo
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eo005.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eo005_000.yaml, hash: 'sha256:da2df78cd7a5cc183ee354effb997e8045d3af2172267ac5b9faea035648cf48'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eo005_000.markers.yaml, hash: 'sha256:90f942cd72582ed574687370b6e8b83addcbbac7c7c7eed1db779f7352436c53'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 706
+  label: 孫真人衛生歌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d3.h1s1
+    span:
+    - body
+    - 706
+    - 944
+  label: 可惜歌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d4.h1s1
+    span:
+    - body
+    - 944
+    - 1183
+  label: 長生歌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d5.h1s1
+    span:
+    - body
+    - 1183
+    - 1410
+  label: 青天歌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d6.h1s1
+    span:
+    - body
+    - 1410
+    - 1513
+  label: 養生銘
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d7.h1s1
+    span:
+    - body
+    - 1513
+    - 1645
+  label: 卻病十法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d8.h1s1
+    span:
+    - body
+    - 1645
+    - 1821
+  label: 病有十不治
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d9.h1s1
+    span:
+    - body
+    - 1821
+    - 2258
+  label: 長生在惜精論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d10.h1s1
+    span:
+    - body
+    - 2258
+    - 3135
+  label: 前修格言
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d11.h1s1
+    span:
+    - body
+    - 3135
+    - 3902
+  label: 修行始事
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d12.h1s1
+    span:
+    - body
+    - 3902
+    - 5032
+  label: 產藥川源論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d13.h1s1
+    span:
+    - body
+    - 5032
+    - 5756
+  label: 精氣神論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d14.h1s1
+    span:
+    - body
+    - 5756
+    - 6112
+  label: 仙師六字治病訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d15.h1s1
+    span:
+    - body
+    - 6112
+    - 6210
+  label: 神水滋養法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d16.h1s1
+    span:
+    - body
+    - 6210
+    - 6397
+  label: 天機潮侯
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d17.h1s1
+    span:
+    - body
+    - 6397
+    - 6961
+  label: 八段導引法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d18.h1s1
+    span:
+    - body
+    - 6961
+    - 7208
+  label: 丹陽祖師回陽固本十六錠金訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d19.h1s1
+    span:
+    - body
+    - 7208
+    - 7523
+  label: 積氣生精
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d20.h1s1
+    span:
+    - body
+    - 7523
+    - 8028
+  label: 煉精化氣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d21.h1s1
+    span:
+    - body
+    - 8028
+    - 9143
+  label: 仙師口訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d22.h1s1
+    span:
+    - body
+    - 9143
+    - 9186
+  label: 日用經
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d23.h1s1
+    span:
+    - body
+    - 9186
+    - 9272
+  label: 固精法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d24.h1s1
+    span:
+    - body
+    - 9272
+    - 9315
+  label: 運氣法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d25.h1s1
+    span:
+    - body
+    - 9315
+    - 9498
+  label: 健脾胃法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d26.h1s1
+    span:
+    - body
+    - 9498
+    - 9619
+  label: 翻江倒海法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d27.h1s1
+    span:
+    - body
+    - 9619
+    - 9711
+  label: 瀉命門大法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d28.h1s1
+    span:
+    - body
+    - 9711
+    - 9795
+  label: 擦腎腧治頻詡法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d29.h1s1
+    span:
+    - body
+    - 9795
+    - 9883
+  label: 擦湧泉穴令腰足輕快法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d30.h1s1
+    span:
+    - body
+    - 9883
+    - 9904
+  label: 睡訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d31.h1s1
+    span:
+    - body
+    - 9904
+    - 9936
+  label: 固手指訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d32.h1s1
+    span:
+    - body
+    - 9936
+    - 9967
+  label: 固齒訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d33.h1s1
+    span:
+    - body
+    - 9967
+    - 10003
+  label: 舌訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d34.h1s1
+    span:
+    - body
+    - 10003
+    - 10040
+  label: 坐訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d35.h1s1
+    span:
+    - body
+    - 10040
+    - 10088
+  label: 眼訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d36.h1s1
+    span:
+    - body
+    - 10088
+    - 10149
+  label: 漱唾訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d37.h1s1
+    span:
+    - body
+    - 10149
+    - 10192
+  label: 撫摩訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d38.h1s1
+    span:
+    - body
+    - 10192
+    - 10242
+  label: 擺身訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d39.h1s1
+    span:
+    - body
+    - 10242
+    - 10297
+  label: 運手訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d40.h1s1
+    span:
+    - body
+    - 10297
+    - 10334
+  label: 運足訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d41.h1s1
+    span:
+    - body
+    - 10334
+    - 10378
+  label: 去汗訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d42.h1s1
+    span:
+    - body
+    - 10378
+    - 10406
+  label: 暖丹田訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d43.h1s1
+    span:
+    - body
+    - 10406
+    - 10433
+  label: 三不動訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d44.h1s1
+    span:
+    - body
+    - 10433
+    - 10451
+  label: 三滿訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d45.h1s1
+    span:
+    - body
+    - 10451
+    - 10492
+  label: 四大忌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eo005_jc_000-d46.h1s1
+    span:
+    - body
+    - 10492
+    - 10620
+  label: 四少訣
+  type: section
+  level: 1
+hash: sha256:0ba6a9531352db8c6c2816aa0729e29aad26d2501cd89c35920903ac23788111
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
