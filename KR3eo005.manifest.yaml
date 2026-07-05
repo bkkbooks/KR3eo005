@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eo005_000.yaml, hash: 'sha256:da2df78cd7a5cc183ee354effb997e8045d3af2172267ac5b9faea035648cf48'}
+  - {seq: 0, filename: KR3eo005_000.yaml, hash: 'sha256:3c988335b2892cbd14abe7439621b0099f249ccdf6fdb050ebb05407b263a7a6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eo005_000.markers.yaml, hash: 'sha256:90f942cd72582ed574687370b6e8b83addcbbac7c7c7eed1db779f7352436c53'}
+  - {seq: 0, role: markers, filename: assets/KR3eo005_000.markers.yaml, hash: 'sha256:c56bdb7f90745668ca1377621dac7bf9801631748131ea47a0a4f560f2b2dc90'}
 table_of_contents:
 - ref:
     seq: 0
@@ -471,7 +471,4 @@ table_of_contents:
   label: 四少訣
   type: section
   level: 1
-hash: sha256:0ba6a9531352db8c6c2816aa0729e29aad26d2501cd89c35920903ac23788111
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b310847aae49ef5c8b4297cd71bdd8bb6e42b9134a49ab852257c32956bdb9e2
